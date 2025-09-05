@@ -1,0 +1,13 @@
+{
+  "name": "Dano em Objeto",
+  "title": "Laudo de Dano em Objeto",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "" },
+    { "level": 1, "title": "Objeto Periciado", "body": "" },
+    { "level": 1, "title": "Exames e Análises", "body": "" },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "" }
+  ]
+}

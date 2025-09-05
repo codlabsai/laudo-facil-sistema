@@ -1,0 +1,28 @@
+{
+  "name": "Furto",
+  "title": "Laudo de Furto Qualificado",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "Em $data_ocorrencia_ext$ ($data_ocorrencia$), ..." },
+    {
+      "level": 1,
+      "title": "Descrição do Local",
+      "children": [
+        { "level": 2, "title": "Área Externa", "body": "" },
+        { "level": 2, "title": "Área Interna", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Objetivo da Perícia", "body": "Verificar vestígios, danos e meios de acesso." },
+    {
+      "level": 1,
+      "title": "Dos Exames",
+      "children": [
+        { "level": 2, "title": "Vestígios Relevantes", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Respostas aos Quesitos", "body": "" },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "(pode ser substituído por bloco padrão de encerramento)" }
+  ]
+}

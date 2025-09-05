@@ -1,0 +1,23 @@
+{
+  "name": "Veículo - Coleta Biológica (DNA)",
+  "title": "Laudo: Veículo com Coleta de Vestígios Biológicos",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "" },
+    {
+      "level": 1,
+      "title": "Veículo e Locais de Coleta",
+      "children": [
+        { "level": 2, "title": "Volante", "body": "" },
+        { "level": 2, "title": "Câmbio", "body": "" },
+        { "level": 2, "title": "Cintos de Segurança", "body": "" },
+        { "level": 2, "title": "Maçanetas", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Procedimentos de Coleta", "body": "" },
+    { "level": 1, "title": "Encaminhamento/Armazenamento", "body": "" },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "" }
+  ]
+}

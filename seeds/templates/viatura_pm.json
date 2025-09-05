@@ -1,0 +1,21 @@
+{
+  "name": "Viatura PM - Dano",
+  "title": "Laudo: Dano em Viatura PM",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "" },
+    { "level": 1, "title": "Descrição da Viatura", "body": "" },
+    {
+      "level": 1,
+      "title": "Análise de Danos por Região",
+      "children": [
+        { "level": 2, "title": "Lateral Direita", "body": "" },
+        { "level": 2, "title": "Lateral Esquerda", "body": "" },
+        { "level": 2, "title": "Dianteira/Traseira", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "" }
+  ]
+}

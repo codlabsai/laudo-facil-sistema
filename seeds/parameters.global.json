@@ -1,0 +1,22 @@
+{
+  "parameters": [
+    { "key": "data_atual", "type": "date", "label": "Data Atual", "scope": "global", "locked": true },
+    { "key": "data_atual_ext", "type": "text", "label": "Data Atual (por extenso)", "scope": "global", "locked": true },
+
+    { "key": "oficio_numero", "type": "text", "label": "Nº do Ofício", "scope": "global", "locked": false },
+    { "key": "processo_sei", "type": "text", "label": "Processo SEI", "scope": "global", "locked": false },
+    { "key": "delegado_nome", "type": "text", "label": "Delegado (nome)", "scope": "global", "locked": false },
+    { "key": "delegacia", "type": "text", "label": "Delegacia", "scope": "global", "locked": false },
+    { "key": "unidade_pericial", "type": "text", "label": "Unidade Pericial", "scope": "global", "locked": false },
+
+    { "key": "nome_perito", "type": "text", "label": "Nome do Perito", "scope": "global", "locked": false },
+    { "key": "tipo_pericia", "type": "text", "label": "Tipo de Perícia", "scope": "global", "locked": false },
+
+    { "key": "qtd_paginas", "type": "number", "label": "Qtd Páginas (preenchido na exportação)", "scope": "global", "locked": true },
+    { "key": "qtd_imagens", "type": "number", "label": "Qtd Imagens (preenchido na exportação)", "scope": "global", "locked": true },
+
+    { "key": "cabecalho_logo_path", "type": "text", "label": "Caminho do Logo (Cabeçalho)", "scope": "global", "locked": false },
+    { "key": "cabecalho_titulo", "type": "text", "label": "Título do Cabeçalho", "scope": "global", "locked": false },
+    { "key": "rodape_texto", "type": "text", "label": "Texto de Rodapé", "scope": "global", "locked": false }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dano em Residência",
+  "title": "Laudo de Dano em Residência",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "" },
+    {
+      "level": 1,
+      "title": "Descrição do Imóvel",
+      "children": [
+        { "level": 2, "title": "Área Externa", "body": "" },
+        { "level": 2, "title": "Área Interna", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Dos Exames", "body": "" },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "" }
+  ]
+}

@@ -1,0 +1,1 @@
+Aos $data_per_ini_ext$ ($data_per_ini$), foi recebido pela $unidade_pericial$ o Ofício nº $oficio_numero$, Processo SEI: $processo_sei$, assinado pelo Delegado de Polícia $delegado_nome$, da $delegacia$, solicitando providências periciais. De posse da determinação, a equipe deslocou-se ao local indicado, iniciando os trabalhos periciais conforme procedimentos técnicos.

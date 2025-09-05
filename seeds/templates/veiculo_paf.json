@@ -1,0 +1,20 @@
+{
+  "name": "Veículo - PAF",
+  "title": "Laudo: Veículo Atingido por Projétil (PAF)",
+  "public": false,
+  "activated": false,
+  "sections": [
+    { "level": 1, "title": "Histórico", "body": "" },
+    {
+      "level": 1,
+      "title": "Análise Técnica do Impacto",
+      "children": [
+        { "level": 2, "title": "Região Atingida", "body": "" },
+        { "level": 2, "title": "Deformações/Fragmentos", "body": "" },
+        { "level": 2, "title": "Possível Trajetória", "body": "" }
+      ]
+    },
+    { "level": 1, "title": "Conclusão", "body": "" },
+    { "level": 1, "title": "Encerramento", "body": "" }
+  ]
+}

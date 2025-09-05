@@ -1,0 +1,5 @@
+Eu, $nome_perito$, Perito Criminal, redigi o presente laudo de $tipo_pericia$, que se encontra registrado em $qtd_paginas$ páginas e ilustrado por $qtd_imagens$ imagens, com timbre oficial. SECRETARIA DA DEFESA SOCIAL – GERÊNCIA GERAL DE POLÍCIA CIENTÍFICA – INSTITUTO DE CRIMINALÍSTICA, em Recife, $data_atual_ext$ ($data_atual$).
+
+__________________________________
+$nome_perito$
+Perito Criminal
